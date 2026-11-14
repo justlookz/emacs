@@ -15,3 +15,4 @@
 /package-quickstart.el
 /package-quickstart.elc
 /tmp/
+*.eld

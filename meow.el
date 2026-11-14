@@ -1,3 +1,4 @@
+;; _*_ lexical-binding: t ; no-byte-compile: t _*_
 (defun meow-setup ()
   (setq meow-cheatsheet-layout meow-cheatsheet-layout-qwerty)
   (meow-motion-define-key

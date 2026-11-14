@@ -1,4 +1,4 @@
-;; _*_ lexical-binding: t ; no-byte-compile: t _*_
+;; -*- lexical-binding: t ; no-byte-compile: t -*-
 
 ;; load custom utilities like my/load for all future packages
 (load (expand-file-name "utils" user-emacs-directory))

@@ -103,7 +103,7 @@
   )
 
 
-(my/load "evil")
+;; (my/load "evil")
 ;; (my/load "meow")
 
 
