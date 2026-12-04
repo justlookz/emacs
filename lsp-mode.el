@@ -9,7 +9,6 @@
   ((rust-mode rust-ts-mode) . lsp-deferred)
   ((c-mode c-ts-mode) . lsp-deferred)
   ((c++-mode c++-ts-mode) . lsp-deferred)
-  ((java-mode java-ts-mode) . lsp-deferred)
   (typst-ts-mode . lsp-deferred)
   (lua-mode . lsp-deferred)
   ((typescript-ts-mode tsx-ts-mode js-ts-mode) . lsp-deferred)
@@ -54,13 +53,7 @@
     :major-modes '(lua-mode)
     :server-id 'lua-language-server
     :priority 1))
-
-  ;; Java settings corresponding to the Eglot workspace configuration.
-  (setq lsp-java-configuration-update-build-configuration "automatic"
-        lsp-java-project-source-paths
-        ["src" "src/main" "src/test"
-         "app/src/main/java" "src/java"]
-        lsp-java-references-code-lens-enabled nil))
+)
 
 ;; Consult integration
 (use-package consult-lsp
@@ -72,4 +65,5 @@
   (:map lsp-mode-map
         ("C-c l s" . consult-lsp-symbols)
         ("C-c l f" . consult-lsp-file-symbols)
-        ("C-c l d" . consult-lsp-diagnostics)))
+        ("C-c l d" . consult-lsp-diagnostics))
+)

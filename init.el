@@ -68,7 +68,7 @@
 ;; load packages
 (my/load "treesitter")
 (my/load "modes")
-;; (my/load "eglot")
+(my/load "eglot")
 (my/load "lsp-mode")
 (my/load "ui")
 
